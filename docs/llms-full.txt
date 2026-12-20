@@ -4,11 +4,11 @@ Generated: 2026-08-16T02:44:36.993Z
 Site: https://jacobcdsmith.github.io
 
 ## About
-Jacob C. Smith is a data scientist and ML engineer based in Buckhannon, West Virginia, transitioning from seven years of enterprise sales and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Builds GPU-accelerated ML systems (CONSIM) and production analytics; has shipped the WVRTP facility inspection system for Readyfuels (https://readyfuels.com) and the Hermes plugin for Nous Research (https://nousresearch.com). Also maintains JCLAW and kairos, local-first AI/agent infrastructure. Open to full-time Data Scientist / ML Engineer roles.
+Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Builds signal-processing work (CONSIM) and production analytics; has shipped an internal operations and compliance application for Readyfuels. Also maintains JCLAW and kairos, local-first AI/agent infrastructure. Available for IT consulting engagements.
 
 Practice areas: data science and ML engineering, operational analytics, AI red-teaming and safety reviews, and local-first AI systems.
 
-Contact: jacobcsmithd@gmail.com · (304) 473-9980 · github.com/Jacobcdsmith · linkedin.com/in/jacob-c-smith
+Contact: jacobcsmithd@gmail.com · (304) 904-0417 · github.com/Jacobcdsmith · linkedin.com/in/jacob-c-smith
 
 ## Research & IP
 First-party reference material, separate from client work and blog. One public document is linked from /research:
@@ -19,18 +19,18 @@ Four items are listed by summary only: Emergent Relational Ontology (ERO) — in
 
 ## Blog Posts (full text)
 
-### From Satellites to Street Signs: How the WVRTP App Finds You
+### From Satellites to Street Signs: How the Inspection App Finds You
 Published: 2026-07-26
-URL: https://jacobcdsmith.github.io/blog/wvrtp-satellites-to-street-signs/
+URL: https://jacobcdsmith.github.io/blog/satellites-to-street-signs/
 Tags: case-study, react, geolocation, power-automate, industrial
 
-From Satellites to Street Signs: How the WVRTP App Finds You
+From Satellites to Street Signs: How the Inspection App Finds You
 
 July 26, 2026 · 5 min read
 
 ---
 
-In industrial maintenance at the West Virginia Regional Technology Park (WVRTP), data integrity is the difference between a safe facility and a catastrophic failure. The WVRTP inspection app is a static React SPA built to solve a specific human problem: proving that inspectors are physically standing at the equipment they're documenting.
+In industrial maintenance at a large facility, data integrity is the difference between a safe facility and a catastrophic failure. The inspection app is a static React SPA built to solve a specific human problem: proving that inspectors are physically standing at the equipment they're documenting.
 
 Why location matters
 
@@ -57,7 +57,7 @@ The sequence: an inspector scans a QR code, the page load triggers the location 
 
 Phase 2: reverse geocoding
 
-To translate coordinates into a readable address, the app calls Nominatim, an OpenStreetMap-powered reverse-geocoding service. Nominatim was chosen because it's free and requires no API key — ideal for a lightweight industrial tool — though its usage policy requires a specific User-Agent header (WVRTPInspectionApp/1.0).
+To translate coordinates into a readable address, the app calls Nominatim, an OpenStreetMap-powered reverse-geocoding service. Nominatim was chosen because it's free and requires no API key — ideal for a lightweight industrial tool — though its usage policy requires a specific User-Agent header (internal operations applicationInspectionApp/1.0).
 
 A sample response looks like:
 
@@ -65,7 +65,7 @@ From phone to spreadsheet
 
 When the inspector submits, the app bundles the inspection results and location data into a flat JSON payload: timestamp, equipment ID (pre-filled from the QR code), latitude/longitude, and the human-readable address from Nominatim.
 
-Because the payload is flat rather than nested, Power Automate needs no complex parsing logic — it performs a 1:1 field mapping straight into a shared Excel spreadsheet. No backend database, no server to maintain, and the whole pipeline stays inside WVRTP's existing Microsoft 365 tenant.
+Because the payload is flat rather than nested, Power Automate needs no complex parsing logic — it performs a 1:1 field mapping straight into a shared Excel spreadsheet. No backend database, no server to maintain, and the whole pipeline stays inside internal operations application's existing Microsoft 365 tenant.
 
 Accuracy and limitations
 
@@ -76,7 +76,7 @@ Field technology has constraints a lab doesn't:
 - Non-blocking failure — if a user denies permission or the signal fails, the form still submits so the inspection record isn't lost, even with blank location fields.
 - Photo omissions — the payload currently captures only the photo's filename, not the binary file; image storage is a planned enhancement.
 
-By layering satellite data, an open-source reverse-geocoder, and low-code cloud automation, the WVRTP app creates a seamless path from a physical boiler to a digital record in a spreadsheet — without a backend, an ops team, or a procurement cycle.
+By layering satellite data, an open-source reverse-geocoder, and low-code cloud automation, the inspection app creates a seamless path from a physical boiler to a digital record in a spreadsheet — without a backend, an ops team, or a procurement cycle.
 
 ---
 
