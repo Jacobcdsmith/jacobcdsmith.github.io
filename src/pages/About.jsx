@@ -17,8 +17,8 @@ const skillClusters = [
     skills: ['SQL', 'Python', 'pandas', 'numpy', 'Tableau', 'Power BI', 'Streamlit', 'Excel formula systems', 'experiment design'],
   },
   {
-    title: 'Deep Learning & GPU',
-    skills: ['CUDA', 'PyTorch', 'JAX', 'GPU acceleration', 'real-time signal processing', 'anomaly detection'],
+    title: 'Machine Learning',
+    skills: ['PyTorch', 'JAX', 'real-time signal processing', 'anomaly detection'],
   },
   {
     title: 'AI / Agent Systems',
@@ -60,19 +60,16 @@ export default function About() {
           <p className="page-eyebrow">About</p>
           <h1 className="page-title">{profile.name}.</h1>
           <p className="page-lead">
-            Data scientist and ML engineer based in {profile.location}, transitioning from seven
-            years of enterprise sales into applied analytics and machine learning.
+            IT consultant based in {profile.location}, with seven years of enterprise sales behind me and applied analytics and IT work since.
           </p>
           <aside className="answer-box">
             <p className="answer-box-label">TL;DR</p>
             <p>
-              <strong>{profile.name}</strong> is a data scientist and ML engineer based in{' '}
+              <strong>{profile.name}</strong> is an IT consultant based in{' '}
               {profile.location}. After seven years in enterprise sales and account management
-              (FleetPride, Cole Truck Parts), he completed the NewForce Cohort 11 data science
-              program and now builds GPU-accelerated ML systems, production analytics, and shipped
-              client work — the WVRTP facility inspection system for <strong>Readyfuels</strong>{' '}
-              and the Hermes plugin for <strong>Nous Research</strong>. Open to full-time Data
-              Scientist / ML Engineer roles.
+              (FleetPride, Cole Truck Parts), he completed the NewForce Cohort 11 data analytics
+              program (July-December 2025). He now runs Chandlar's Enterprises and built an internal
+              operations and compliance application for <strong>Readyfuels</strong>.
             </p>
           </aside>
           <div className="hero-actions">
@@ -89,31 +86,29 @@ export default function About() {
             <p>
               Seven years in enterprise sales and account management taught me how decisions
               actually get made inside a business — what data gets trusted, what gets ignored, and
-              why. The <strong>NewForce Cohort 11</strong> data science program gave me the tools to
+              why. The <strong>NewForce Cohort 11</strong> data analytics program gave me the tools to
               build the systems that should have existed the whole time: SQL, Python, statistical
               modeling, and dashboard architecture that stakeholders actually use.
             </p>
             <p>
-              On the ML side, <strong>CONSIM</strong> is a GPU-accelerated framework for real-time
-              pattern detection in high-dimensional time-series data — a 20x performance uplift over
-              a CPU baseline using CUDA/PyTorch and JAX, with phase-coherence tracking and
+              On the ML side, <strong>CONSIM</strong> is a framework for real-time
+              pattern detection in high-dimensional time-series data using PyTorch and JAX, with phase-coherence tracking and
               spectral-analysis modules for streaming anomaly detection. The{' '}
               <strong>GitHub Language Analysis Platform</strong> is a data-analysis capstone
               spanning 1,200+ repositories, from ANOVA-backed language comparisons to an interactive
               React/Plotly dashboard.
             </p>
             <p>
-              On the delivery side: for <strong>Readyfuels</strong> I shipped the WVRTP facility
-              inspection system — a React/Vite/TypeScript app on Vercel with QR-driven capture and
-              Power Automate pipelines — alongside a 1,135-formula Excel workbook for field safety
-              scoring and KPIs. For <strong>Nous Research</strong> I built the Hermes plugin: a
+              On the delivery side: for <strong>Readyfuels</strong> I shipped an internal operations and compliance application — a React/Vite/TypeScript app on Vercel with QR-driven capture and
+              Power Automate pipelines — alongside a 105-formula Excel workbook for field safety
+              scoring and KPIs. I also built agent tooling: a
               three-subagent stack (codegen, red-team, resource-gathering) running under a
               persistent <code>SOUL.md</code> identity layer with OpenRouter multi-provider routing.
             </p>
             <p>
-              I'm not narrowly a modeling-only data scientist — I ship the full stack around the
+              I don't just model — I ship the full stack around the
               model. That means JavaScript, HTML/CSS, and React on the front end (this site and the
-              WVRTP app are both built and deployed by me end to end), SQL and API/webhook
+              inspection app are both built and deployed by me end to end), SQL and API/webhook
               integration wiring services together, and some exploratory work in Elixir/Phoenix.
               If a role needs someone who can move between a Jupyter notebook, a dashboard, and a
               deployed web app in the same week, that's the shape of practice this reflects.

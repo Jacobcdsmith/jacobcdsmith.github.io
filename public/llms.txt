@@ -1,82 +1,65 @@
 # Jacob C. Smith
 
-> Data scientist and ML engineer based in Buckhannon, West Virginia,
-> transitioning from seven years of enterprise sales and account management
-> into applied analytics and machine learning via the NewForce Cohort 11 data
-> science program. Tagline: "I turn messy, high-dimensional data into
-> decisions and systems that ship." Has shipped the WVRTP facility inspection
-> system for Readyfuels (https://readyfuels.com) and the Hermes plugin for
-> Nous Research (https://nousresearch.com). Open to full-time Data Scientist /
-> ML Engineer roles.
+> IT consultant based in Buckhannon, West Virginia. I run Chandlar's
+> Enterprises: computer and network support, websites, data and
+> spreadsheets, and practical automation for community lenders, nonprofits,
+> and small businesses. Background: seven years of enterprise sales and
+> account management, then applied analytics and IT work, including an
+> internal operations and compliance application built for Readyfuels.
+> NewForce Cohort 11 graduate (July-December 2025).
 
 ## About
 - Site: https://jacobcdsmith.github.io
 - Email: jacobcsmithd@gmail.com
-- Phone: (304) 473-9980
+- Phone: (304) 904-0417
 - GitHub: https://github.com/Jacobcdsmith
 - LinkedIn: https://linkedin.com/in/jacob-c-smith
 - Location: Buckhannon, West Virginia, USA
-- Availability: Open to full-time Data Scientist / ML Engineer roles (remote or relocation); also available for scoped analytics/AI engagements
+- Availability: Available for IT consulting engagements; also available for scoped analytics and automation work
 
 ## Background
-- 2021–2022: Outside Sales Representative, Cole Truck Parts
-- 2022–2024: Strategic Account Manager | Analytics Lead, FleetPride — 18% YoY territory growth, SQL-automated CRM reporting, Power BI demand forecasting at 82% accuracy
-- 2024–2025: NewForce Cohort 11 data science program graduate
-- Nov 2025–present: Independent data & AI systems work (see Active Projects)
+- 2018-2020: Sales Agent, U.S. Cellular
+- 2021-2022: Outside Sales Representative, Cole Truck Parts
+- September 2022-June 2024: Account Manager, FleetPride
+- July-December 2025: NewForce Cohort 11 data analytics program, Mountwest Community & Technical College
+- September 2025-July 2026: Data Analyst and Developer, Readyfuels
+- October 2026-present: Owner, Chandlar's Enterprises
 
-## Data Science & ML Projects
-- CONSIM: GPU-accelerated framework for real-time pattern detection in
-  high-dimensional time-series data. 20x performance uplift via CUDA/PyTorch
-  and JAX; phase-coherence tracking and spectral-analysis modules for
-  streaming anomaly detection.
-- GitHub Language Analysis Platform: data-analysis capstone across 1,200+
-  GitHub repositories — six-notebook pipeline (ANOVA-backed language
-  comparison, correlation analysis, 3D visualization) feeding a React/Plotly
-  dashboard. https://git-hub-language-capstone.vercel.app/
-- Enterprise Predictive Analytics Platform: classification engine, 78%
-  cross-validated accuracy over 200k+ records, REST API + TypeScript
-  dashboard.
-- Traffic Safety & Infrastructure Optimization: spatio-temporal analysis of
-  200k+ collision records informing a $1.2M infrastructure investment.
-
-## Services
-- Operational analytics engagements (SQL, Python, BI dashboards, forecasts,
-  formula-heavy KPI / safety scoring systems — proven on the WVRTP work for
-  Readyfuels)
-- AI red-teaming and safety reviews for LLM-powered features and agent stacks
-  (delivery example: red-team subagent inside the Hermes plugin for
-  Nous Research; concrete artifact: the NIGHTMARE penetration-testing suite)
-- Local-first AI systems (JCLAW, kairos, agent/MCP infrastructure)
-- Systems audits and decision architecture for founders and ops leaders
-
-## Active / Open-Source Projects
+## Projects
+- CONSIM: signal-processing framework for real-time pattern detection in
+  high-dimensional time-series data, with phase-coherence tracking and
+  spectral-analysis modules for streaming anomaly detection.
+- GitHub Language Analysis Platform: analyzed 1,200 GitHub repositories
+  across 12 languages, with an interactive dashboard.
+  https://git-hub-language-capstone.vercel.app/
+- Public-transit on-time performance analysis by route, time of day, and
+  operator (Python).
+- Traffic crash analysis: 218,319 municipal traffic-accident records
+  analyzed in Excel by time, location, and collision type.
+- Internal operations and compliance application (Readyfuels):
+  React/Vite/TypeScript with QR-driven capture, browser geolocation
+  validation, a Power Automate pipeline into Excel, and companion
+  workbooks for field safety scoring and KPIs (105 formulas).
+  Case study: https://jacobcdsmith.github.io/blog/satellites-to-street-signs/
 - JCLAW: local-first LLM runtime with multi-provider routing, persistent
   sessions, conversation branching, agentic loops, and MCP dual-mode
   operation.
-- kairos: local-first knowledge workspace — parses docs/code/logs by
-  structure and traces concepts via explicit, typed relations; zero
-  embeddings, zero network calls.
-- Hermes plugin (for Nous Research): three-subagent stack (codegen,
-  red-team, resource-gathering) under a persistent SOUL.md identity layer
-  with OpenRouter routing.
-- WVRTP Facility Inspection System (for Readyfuels): React/Vite/TypeScript
-  app on Vercel with QR-driven capture, browser geolocation, Power Automate
-  pipelines, and a companion 1,135-formula safety + KPI Excel workbook.
-  Case study: https://jacobcdsmith.github.io/blog/wvrtp-satellites-to-street-signs/
-- Wave Analyzer (OmniWave): Android real-time audio/RF spectrum analyzer
-  with AI signal classification.
-- agent-flow-canvas: browser-based visual builder for AI agent workflows.
-- UNIHIKER K10 skill package + ESP32-S3 firmware: embedded/edge work.
+- kairos: local-first knowledge workspace that parses docs, code, and logs
+  by structure and traces concepts via explicit, typed relations.
+- Wave Analyzer (OmniWave): Android real-time audio/RF spectrum analyzer.
+- UNIHIKER K10 and ESP32-S3 firmware: embedded and edge work.
 
-## Research & IP
-- Causal Compression Graphs (CCG) — public theory paper:
-  https://jacobcdsmith.github.io/research/causal-compression-graphs.md
-- Emergent Relational Ontology (ERO) — summary only, in revision.
-- Pre-filing items (details on request post-filing): Hysteretic Computing,
-  Multicomputational Phase Transitions in Quantum-Classical Hybrid Systems,
-  Operationalized Section 8: Multicomputation Branching.
-- Additional unpublished IP available under NDA — email
-  jacobcsmithd@gmail.com.
+## Services
+- IT support: Windows and Linux repair, home and small-office networks,
+  diagnostics, SSD/RAM upgrades, data recovery
+- Websites for small businesses, fixed price
+- Operational analytics: SQL, Python, dashboards, spreadsheet systems
+- Local-first AI systems and practical automation
+- Systems audits and decision architecture for founders and ops leaders
+
+## Certifications
+- DataCamp: Python Data Associate (October 2025); AI Engineer for Data
+  Scientists Associate (November 2025)
 
 ## Key Pages
 - Home: https://jacobcdsmith.github.io/
@@ -87,4 +70,4 @@
 - Experience: https://jacobcdsmith.github.io/experience
 - Contact: https://jacobcdsmith.github.io/contact
 - Blog: https://jacobcdsmith.github.io/blog
-- Résumé (PDF): https://jacobcdsmith.github.io/jacob-c-smith-resume.pdf
+- Resume (PDF): https://jacobcdsmith.github.io/jacob-c-smith-resume.pdf

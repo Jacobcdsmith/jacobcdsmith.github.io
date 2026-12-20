@@ -25,7 +25,7 @@ export function personSchema() {
       'SQL',
       'JavaScript',
       'Full-Stack Web Development',
-      'GPU-accelerated computing',
+      'signal processing',
       'Data Analytics',
       'Statistical Modeling',
       'API Integration',

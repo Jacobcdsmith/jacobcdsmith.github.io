@@ -1,7 +1,7 @@
 /* ============================================================
    Jacob C. Smith — Portfolio
    Archival / cyanotype aesthetic. Monospace-heavy, blue-accented.
-   Inspired by nousresearch.com (light) + readyfuels.com (dark).
+   Archival light theme + navy dark theme.
    ============================================================ */
 
 /* Font loading moved to a <link rel="stylesheet"> in index.html (and the
@@ -1268,12 +1268,12 @@ main { flex: 1; }
   a { color: black; text-decoration: underline; }
 }
 
-/* ---------- Archival aesthetic overrides (Nous + Readyfuels DNA) ---------- */
+/* ---------- Archival aesthetic overrides (archival + Readyfuels DNA) ---------- */
 
-/* Tighter top border on header — dashed underline like Nous */
+/* Tighter top border on header — dashed underline like archival */
 .site-header { border-bottom: 1px dashed var(--border); }
 
-/* Eyebrows everywhere get the Nous "OUTPUT 96 / SEED" feel */
+/* Eyebrows everywhere get the archival "OUTPUT 96 / SEED" feel */
 .hero-eyebrow,
 .page-eyebrow,
 .featured-eyebrow,

@@ -14,7 +14,7 @@ export default function Footer() {
               <span className="brand-name">Jacob C. Smith<span className="brand-dot">.</span></span>
             </Link>
             <p className="footer-tagline">
-              Data scientist &amp; ML engineer transitioning from enterprise sales into applied
+              IT consultant with an enterprise-sales background into applied
               analytics and ML. Based in {profile.location}.
             </p>
             <NewsletterForm

@@ -1,19 +1,19 @@
 export const homeFaq = [
   {
     q: 'Who is Jacob C. Smith?',
-    a: 'Jacob C. Smith is a data scientist and ML engineer based in Buckhannon, West Virginia, transitioning from seven years of enterprise sales and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. He builds GPU-accelerated ML systems, production analytics, and has shipped the WVRTP facility inspection system for Readyfuels and the Hermes plugin for Nous Research. He is open to full-time Data Scientist / ML Engineer roles.',
+    a: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. He runs Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation for community lenders, nonprofits, and small businesses. Before that: seven years of enterprise sales and account management (FleetPride, Cole Truck Parts), the NewForce Cohort 11 data analytics program, and data/IT work including an internal operations and compliance application for Readyfuels.',
   },
   {
     q: 'What is Jacob looking for?',
-    a: 'A full-time Data Scientist or Machine Learning Engineer role, remote or on-site. He is also available for scoped operational-analytics and AI-tooling engagements — see the Services page.',
+    a: 'IT consulting work for small businesses, nonprofits, and community lenders: computer and network support, websites, data and spreadsheets, and practical automation — see the Services page.',
   },
   {
     q: 'What is Jacob currently working on?',
-    a: 'CONSIM, a GPU-accelerated signal-processing framework (20x performance uplift via CUDA/PyTorch/JAX); the GitHub Language Analysis Platform, a data-analysis capstone across 1,200+ repositories; the WVRTP facility inspection system and a 1,135-formula safety + KPI Excel workbook for Readyfuels; the Hermes agent plugin for Nous Research; and JCLAW / kairos on the local-first AI infrastructure side.',
+    a: 'CONSIM, a signal-processing framework; the GitHub Language Analysis Platform, a data-analysis capstone across 1,200+ repositories; an internal operations and compliance application and a 105-formula safety + KPI Excel workbook for Readyfuels; and JCLAW / kairos on the local-first AI infrastructure side.',
   },
   {
     q: 'What is CONSIM?',
-    a: 'CONSIM is a GPU-accelerated framework for real-time pattern detection in high-dimensional time-series data, built with CUDA/PyTorch and JAX. It achieves a 20x performance uplift over a CPU baseline and includes phase-coherence tracking and spectral-analysis modules for streaming anomaly detection.',
+    a: 'CONSIM is a framework for real-time pattern detection in high-dimensional time-series data, built with PyTorch and JAX. It includes phase-coherence tracking and spectral-analysis modules for streaming anomaly detection.',
   },
   {
     q: 'What is JCLAW?',

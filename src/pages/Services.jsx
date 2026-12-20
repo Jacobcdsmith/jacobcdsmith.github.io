@@ -42,10 +42,9 @@ export default function Services() {
           <aside className="answer-box">
             <p className="answer-box-label">TL;DR</p>
             <p>
-              Operational analytics (proven on the WVRTP work at{' '}
+              Operational analytics (proven on the internal operations work at{' '}
               <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>),
-              AI red-teaming (delivered as a subagent inside the Hermes plugin for{' '}
-              <a href="https://nousresearch.com" target="_blank" rel="noopener noreferrer">Nous Research</a>),
+              AI red-teaming (built and tested on my own agent stacks first),
               local-first AI systems (JCLAW + MCP infrastructure), and decision-architecture audits.
               Most engagements are 2–4 weeks with optional retainer.
             </p>

@@ -6,39 +6,39 @@ import { breadcrumbSchema } from '../lib/structured-data.js'
 
 const items = [
   {
-    title: 'Independent — Data & AI Systems',
-    org: 'Self-employed',
-    period: 'Nov 2025 — present',
+    title: 'Owner — Chandlar\'s Enterprises',
+    org: 'Chandlar\'s Enterprises',
+    period: 'October 2026 — present',
     location: 'Buckhannon, WV (remote, worldwide)',
     bullets: [
-      'Shipped the WVRTP facility inspection system for Readyfuels: React/Vite/TypeScript on Vercel, QR-driven capture with browser geolocation, and a Power Automate pipeline into a Microsoft 365 backend — plus a 1,135-formula safety + KPI Excel workbook used by operators in the field.',
-      'Built the Hermes plugin for Nous Research: a three-subagent stack (codegen, red-team, resource-gathering) under a persistent SOUL.md identity layer with OpenRouter multi-provider routing.',
+      'Local practice offering flat-rate repair work — diagnostics, virus cleanup, SSD and RAM installs, and data recovery — alongside IT support, fixed-price websites, and small-business analytics.',
+      'Data Analyst and Developer at Readyfuels (September 2025 — July 2026): built an internal operations and compliance application with QR-driven capture, browser geolocation validation, and a Power Automate pipeline into Excel, plus companion workbooks for field safety scoring and KPIs (105 formulas).',
       'Local-first AI/agent infrastructure: JCLAW (SQLite-backed agentic runtime) and kairos (provenance-first local knowledge tool).',
       'Operational analytics engagements: SQL, Python, BI dashboards, forecasts, and decision systems for ops leaders and small teams.',
       'Pro bono digital infrastructure: regional hospitality client (ecommerce platform pivot evaluation) and Spark / sparkwv.org (zero-downtime email infrastructure migration to Google Workspace).',
     ],
   },
   {
-    title: 'Data Science & ML Projects — CONSIM, GitHub Language Analysis Platform',
+    title: 'Data & Software Projects — CONSIM, GitHub Language Analysis Platform',
     org: 'Independent / NewForce capstone work',
     period: '2024 — present',
     location: 'Remote',
     bullets: [
-      'CONSIM: engineered a GPU-accelerated framework for real-time pattern detection in high-dimensional time-series data — a 20x performance uplift via CUDA/PyTorch and JAX, with phase-coherence tracking and spectral-analysis modules for streaming anomaly detection.',
+      'CONSIM: a signal-processing framework for real-time pattern detection in high-dimensional time-series data, with phase-coherence tracking and spectral-analysis modules for streaming anomaly detection.',
       'GitHub Language Analysis Platform: a six-notebook data-analysis pipeline (ANOVA-backed language comparison, correlation analysis, 3D visualization) across 1,200+ repositories, feeding an interactive React/Plotly dashboard.',
-      'Enterprise Predictive Analytics Platform: classification engine with 78% cross-validated accuracy over 200k+ records, served via a REST API and a TypeScript executive dashboard.',
-      'Traffic Safety & Infrastructure Optimization: spatio-temporal analysis of 200k+ collision records that informed a $1.2M infrastructure investment strategy.',
+      'Enterprise Predictive Analytics Platform: classification engine over 200k+ records, served via a REST API and a TypeScript executive dashboard.',
+      'Traffic Safety & Infrastructure Optimization: spatio-temporal analysis of 218,319 municipal traffic-accident records, analyzed by time, location, and collision type.',
     ],
   },
   {
-    title: 'Strategic Account Manager | Analytics Lead',
+    title: 'Account Manager',
     org: 'FleetPride',
-    period: '2022 — 2024',
+    period: 'September 2022 — June 2024',
     location: 'Buckhannon, WV',
     bullets: [
-      'Scaled territory revenue by 18% YoY ($500k+) by deploying predictive bundling models and customer segmentation.',
-      'Automated CRM reporting via SQL, identifying churn risk and driving a 25% increase in contract renewals.',
-      'Developed demand-forecasting models in Power BI with 82% accuracy to optimize inventory across distributed nodes.',
+      'Managed B2B customer accounts; client-facing account management and follow-through.',
+      'Automated CRM reporting via SQL to flag churn risk.',
+      'Built demand-forecasting views in Power BI for inventory planning.',
     ],
   },
   {
@@ -47,23 +47,22 @@ const items = [
     period: '2021 — 2022',
     location: 'Jane Lew, WV',
     bullets: [
-      'Optimized B2B acquisition strategy through CRM lead scoring, improving regional conversion rates by 18%.',
+      'Outside sales and account work with commercial customers.',
     ],
   },
   {
-    title: 'NewForce Cohort 11 — Data Science Program Graduate',
-    org: 'NewForce',
-    period: '2024 — 2025',
+    title: 'NewForce Cohort 11 — Data Analytics Program Graduate',
+    org: 'NewForce / Mountwest Community & Technical College',
+    period: 'July — December 2025',
     location: 'Remote / WV',
     bullets: [
-      'Intensive data science program: SQL window functions, Python statistical computing, dashboard architecture.',
-      '1st place, DataCamp Dog Breed Classification competition.',
+      'Intensive data analytics program: SQL window functions, Python statistical computing, dashboard architecture.',
       'DataCamp Certified: AI Engineer for Data Scientists Associate, Python Data Associate; plus Data Literacy and AI Fundamentals certifications.',
     ],
   },
   {
     title: 'Data Analyst Program',
-    org: 'Mountain West Technical College',
+    org: 'Mountwest Community & Technical College',
     period: '',
     location: 'Remote',
     bullets: [
@@ -86,7 +85,7 @@ export default function Experience() {
     <>
       <SEO
         title="Experience"
-        description="Career transition from enterprise sales (FleetPride, Cole Truck Parts) into data science via NewForce Cohort 11; GPU-accelerated ML (CONSIM); shipped client work with Readyfuels (WVRTP) and Nous Research (Hermes plugin)."
+        description="IT consultant in Buckhannon, WV: Chandlar's Enterprises, internal operations application for Readyfuels, NewForce Cohort 11, enterprise sales background at FleetPride and Cole Truck Parts."
         path="/experience"
         jsonLd={[
           breadcrumbSchema([
@@ -109,12 +108,11 @@ export default function Experience() {
             <p>
               <strong>{profile.name}</strong> spent seven years in enterprise sales and account
               management (FleetPride, Cole Truck Parts) before completing the NewForce Cohort 11
-              data science program. He now builds GPU-accelerated ML systems (CONSIM), production
-              analytics, and has shipped the WVRTP facility inspection system for{' '}
-              <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>{' '}
-              and the Hermes plugin for{' '}
-              <a href="https://nousresearch.com" target="_blank" rel="noopener noreferrer">Nous Research</a>.
-              Open to full-time Data Scientist / ML Engineer roles.
+              data analytics program. He now runs Chandlar's Enterprises — IT support, websites,
+              data and spreadsheets, and practical automation — and built an internal operations
+              and compliance application for{' '}
+              <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>.
+              Available for IT consulting engagements.
             </p>
           </aside>
           <div className="hero-actions">

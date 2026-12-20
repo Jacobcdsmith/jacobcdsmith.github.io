@@ -1,20 +1,8 @@
 [
   {
-    "quote": "Designed and shipped the WVRTP facility inspection system — React/Vite/TypeScript on Vercel, QR-driven capture, Power Automate pipelines, protected routes — alongside a 1,135-formula safety and KPI Excel workbook used by operators in the field.",
-    "name": "Readyfuels",
-    "role": "Industrial / operations tooling",
-    "company": "Nov 2025 – present"
-  },
-  {
-    "quote": "Built the Hermes plugin: a three-subagent stack (codegen, red-team, resource-gathering) with a persistent SOUL.md identity layer and OpenRouter-based multi-provider routing.",
-    "name": "Nous Research",
-    "role": "Agent & AI systems",
-    "company": "2026"
-  },
-  {
-    "quote": "Migrated email infrastructure from HostGator to Google Workspace, including DNS cutover, mailbox provisioning, and operational handoff — zero downtime for active accounts.",
+    "quote": "Migrated email infrastructure from HostGator to Google Workspace, including DNS cutover, mailbox provisioning, and operational handoff \u2014 zero downtime for active accounts.",
     "name": "Spark / sparkwv.org",
     "role": "Pro bono digital infrastructure",
-    "company": "2025–2026"
+    "company": "2025\u20132026"
   }
 ]

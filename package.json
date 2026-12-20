@@ -1,7 +1,7 @@
 {
   "name": "jacobcdsmith.github.io",
   "version": "1.0.0",
-  "description": "Jacob C. Smith - Data Scientist & ML Engineer portfolio",
+  "description": "Jacob C. Smith - IT Consultant portfolio",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -15,7 +15,7 @@ export default function Projects() {
     <>
       <SEO
         title="Projects"
-        description="Data analysis and ML engineering projects: GitHub Language Analysis Platform, CONSIM GPU-accelerated signal processing, the WVRTP facility inspection system (Readyfuels), JCLAW agentic runtime, kairos, Wave Analyzer, and a red-teaming suite — plus embedded and operational analytics work."
+        description="Data analysis and ML engineering projects: GitHub Language Analysis Platform, CONSIM signal processing, an internal operations and compliance application (Readyfuels), JCLAW agentic runtime, kairos, Wave Analyzer, and a red-teaming suite — plus embedded and operational analytics work."
         path="/projects"
         jsonLd={[
           breadcrumbSchema([
@@ -30,7 +30,7 @@ export default function Projects() {
           <p className="page-eyebrow">Projects</p>
           <h1 className="page-title">Things I’m building.</h1>
           <p className="page-lead">
-            A mix of data analysis capstones, GPU-accelerated ML, shipped client work, and agent /
+            A mix of data analysis capstones, signal processing and analytics, shipped client work, and agent /
             local-first AI infrastructure. Code is on GitHub where permitted; client work is
             documented under NDA.
           </p>
@@ -38,11 +38,11 @@ export default function Projects() {
             <p className="answer-box-label">TL;DR</p>
             <p>
               Data &amp; ML: the <strong>GitHub Language Analysis Platform</strong> (1,200+ repo
-              capstone) and <strong>CONSIM</strong> — a GPU-accelerated signal-processing framework
-              with a 20x performance uplift via CUDA/PyTorch/JAX. Industrial: the{' '}
-              <strong>WVRTP facility inspection system</strong> for{' '}
+              capstone) and <strong>CONSIM</strong>, a signal-processing framework
+              built with PyTorch/JAX. Client work: the{' '}
+              <strong>internal operations and compliance application</strong> for{' '}
               <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>.
-              Agent infrastructure: <strong>JCLAW</strong>, the Hermes plugin for Nous Research, and{' '}
+              Agent infrastructure: <strong>JCLAW</strong> and{' '}
               <strong>kairos</strong>, a local-first knowledge tool. Also: an Android RF/audio
               spectrum analyzer, a red-teaming console, and embedded work on the UNIHIKER K10 and
               ESP32-S3. Most paid client work is operational analytics under NDA; references on

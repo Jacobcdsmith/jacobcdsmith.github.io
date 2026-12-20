@@ -42,12 +42,12 @@ export default function Home() {
         <div className="container">
           <div className="hero-grid">
             <div>
-              <p className="hero-eyebrow">Data Scientist &amp; ML Engineer · {profile.location}</p>
+              <p className="hero-eyebrow">IT Consultant · {profile.location}</p>
               <h1 className="hero-title">
                 I turn messy, high-dimensional data into <span className="accent">decisions that ship</span>.
               </h1>
               <p className="hero-sub">
-                For <strong>employers</strong> hiring Data Scientists / ML Engineers, for{' '}
+                For <strong>employers</strong> looking for IT help that ships, for{' '}
                 <strong>clients</strong> who need analytics or AI tooling that ships, and for{' '}
                 <strong>peers</strong> who want the writing.
               </p>
@@ -67,7 +67,7 @@ export default function Home() {
                   <span aria-hidden="true">●</span> {profile.availability}
                 </span>
                 <span className="hero-meta-item">
-                  <span aria-hidden="true">›</span> Python · SQL · PyTorch/JAX · JavaScript/React · GPU computing
+                  <span aria-hidden="true">›</span> Python · SQL · PyTorch/JAX · JavaScript/React · signal processing
                 </span>
               </div>
             </div>
@@ -77,7 +77,7 @@ export default function Home() {
               <div className="hero-pillars">
                 <Link to="/projects" className="hero-pillar">
                   <span className="hero-pillar-label">Applied data science &amp; ML</span>
-                  <span className="hero-pillar-text">GPU-accelerated signal processing (CONSIM), predictive models, analysis capstones.</span>
+                  <span className="hero-pillar-text">signal processing (CONSIM), predictive models, analysis capstones.</span>
                   <span className="hero-pillar-link">→ projects</span>
                 </Link>
                 <Link to="/services#analytics-engagements" className="hero-pillar">
@@ -101,12 +101,11 @@ export default function Home() {
         <aside className="answer-box">
           <p className="answer-box-label">TL;DR</p>
           <p>
-            <strong>{profile.name}</strong> is a data scientist and ML engineer based in{' '}
-            {profile.location}, transitioning from seven years of enterprise sales into applied
-            analytics and machine learning. Builds GPU-accelerated ML systems (CONSIM), production
-            analytics, and local-first AI infrastructure (JCLAW, kairos); has shipped the WVRTP
-            facility inspection system for <strong>Readyfuels</strong> and the Hermes plugin for{' '}
-            <strong>Nous Research</strong>. NewForce Cohort 11 graduate — {profile.availability.toLowerCase()}.
+            <strong>{profile.name}</strong> is an IT consultant based in{' '}
+            {profile.location}. He runs Chandlar's Enterprises: computer and network support,
+            websites, data and spreadsheets, and practical automation. Before that, seven years of
+            enterprise sales and account management, then applied analytics and IT work including an
+            internal operations application for <strong>Readyfuels</strong>. NewForce Cohort 11 graduate — {profile.availability.toLowerCase()}.
           </p>
         </aside>
 

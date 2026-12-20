@@ -16,26 +16,26 @@ export const projects = [
     ],
   },
   {
-    name: 'CONSIM — GPU-Accelerated Signal Processing',
+    name: 'CONSIM — Signal Processing',
     repo: 'Jacobcdsmith/CONSIM',
     status: 'Active development',
     summary:
-      'GPU-accelerated framework for real-time pattern detection in high-dimensional time-series data — a 20x performance uplift over a CPU baseline.',
+      'Framework for real-time pattern detection in high-dimensional time-series data.',
     detail:
-      'CUDA/PyTorch + JAX for parallelized mutual-information computation, with phase-coherence tracking and spectral-analysis modules for streaming anomaly detection. Includes a Streamlit dashboard for live exploration and a results pipeline.',
-    tags: ['pytorch', 'jax', 'cuda', 'gpu', 'signal-processing', 'streamlit'],
+      'PyTorch and JAX for parallelized mutual-information computation, with phase-coherence tracking and spectral-analysis modules for streaming anomaly detection. Includes a Streamlit dashboard for live exploration and a results pipeline.',
+    tags: ['pytorch', 'jax', 'signal-processing', 'streamlit'],
     actions: [{ label: 'GitHub', href: 'https://github.com/Jacobcdsmith/CONSIM', external: true }],
   },
   {
-    name: 'WVRTP Facility Inspection System',
-    status: 'Shipped · Client (Readyfuels)',
+    name: 'Internal Operations Application (Readyfuels)',
+    status: 'Shipped · Readyfuels',
     summary:
       'Full-stack React/Vite/TypeScript web app on Vercel for facility inspections, with QR-driven capture wired into Power Automate.',
     detail:
-      'Protected routes, role-aware UI, mobile-first capture with GPS reverse-geocoding, and a flat-JSON payload that pushes straight into a Microsoft 365 Excel backend — no database required. Companion artifact: a 1,135-formula Excel workbook for safety scoring and KPIs used by operators in the field.',
+      'Protected routes, role-aware UI, mobile-first capture with GPS reverse-geocoding, and a flat-JSON payload that pushes straight into a Microsoft 365 Excel backend — no database required. Companion artifact: a 105-formula Excel workbook for safety scoring and KPIs used by operators in the field.',
     tags: ['react', 'vite', 'typescript', 'vercel', 'power-automate', 'industrial'],
     actions: [
-      { label: 'Read the case study', to: '/blog/wvrtp-satellites-to-street-signs' },
+      { label: 'Read the case study', to: '/blog/satellites-to-street-signs' },
       { label: 'Readyfuels', href: 'https://readyfuels.com', external: true },
     ],
   },
@@ -49,16 +49,6 @@ export const projects = [
       'Persistent sessions, multi-provider routing (Anthropic, OpenAI, Groq, Gemini, Ollama, LM Studio, OpenRouter), conversation branching, response diffing, agentic loops, evals, and MCP dual-mode operation. Companion projects: MCPStarfleetCommand (dual-transport MCP server) and a local WebSocket MCP gateway. Designed for sovereignty: zero telemetry, fully local.',
     tags: ['llm', 'local-first', 'mcp', 'agent-stacks', 'sqlite'],
     actions: [{ label: 'GitHub', href: 'https://github.com/Jacobcdsmith/jclaw-framework', external: true }],
-  },
-  {
-    name: 'Hermes plugin (Nous Research)',
-    status: 'Shipped · Agent infrastructure',
-    summary:
-      'Three-subagent stack — codegen, red-team, resource-gathering — orchestrated under a persistent SOUL.md identity layer.',
-    detail:
-      'OpenRouter-based multi-provider routing, deterministic subagent contracts, and red-team-as-first-class behavior so the system tests itself. Built for the Hermes line at Nous Research.',
-    tags: ['agent-stacks', 'openrouter', 'red-team', 'identity-layer'],
-    actions: [{ label: 'Nous Research', href: 'https://nousresearch.com', external: true }],
   },
   {
     name: 'kairos',

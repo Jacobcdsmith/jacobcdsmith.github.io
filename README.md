@@ -3,11 +3,11 @@
 [![Live Site](https://img.shields.io/badge/Live-jacobcdsmith.github.io-1d4dba?style=for-the-badge)](https://jacobcdsmith.github.io)
 [![License](https://img.shields.io/badge/License-MIT-1d4dba?style=for-the-badge)](LICENSE)
 
-> **Data Scientist · ML Engineer · Career Transitioner**
+> **IT Consultant · Chandlar's Enterprises**
 
-This repository is the source for [jacobcdsmith.github.io](https://jacobcdsmith.github.io) — the public-facing site and blog for Jacob C. Smith, a data scientist and ML engineer based in Buckhannon, West Virginia, transitioning from enterprise sales into applied analytics and machine learning.
+This repository is the source for [jacobcdsmith.github.io](https://jacobcdsmith.github.io) — the public-facing site and blog for Jacob C. Smith, an IT consultant based in Buckhannon, West Virginia, with an enterprise-sales background and applied analytics and IT work since.
 
-The site presents the résumé and job search (open to full-time Data Scientist / ML Engineer roles), data/ML projects (CONSIM GPU-accelerated signal processing, the GitHub Language Analysis Platform), shipped client work (the WVRTP facility inspection system for [Readyfuels](https://readyfuels.com) and the Hermes plugin for [Nous Research](https://nousresearch.com)), agent/local-first AI infrastructure (JCLAW, kairos), embedded work, and a writing surface. Scoped consulting engagements remain available alongside the job search.
+The site presents the résumé and IT consulting practice, data/ML projects (CONSIM signal processing, the GitHub Language Analysis Platform), shipped client work (an internal operations and compliance application for [Readyfuels](https://readyfuels.com)), agent/local-first AI infrastructure (JCLAW, kairos), embedded work, and a writing surface. Scoped consulting engagements are available.
 
 Tagline: *"I turn messy, high-dimensional data into decisions and systems that ship."*
 
@@ -15,7 +15,7 @@ Tagline: *"I turn messy, high-dimensional data into decisions and systems that s
 
 ## Aesthetic
 
-Archival / cyanotype-blue with monospace-heavy typography. Inspired by [nousresearch.com](https://nousresearch.com) (white background, ALL-CAPS monospace headings, dashed dividers, underlined section titles) and [readyfuels.com](https://readyfuels.com) (navy dark mode, bracket-wrapped wordmark).
+Archival / cyanotype-blue with monospace-heavy typography. Archival styling: white background, ALL-CAPS monospace headings, dashed dividers, underlined section titles, navy dark mode, bracket-wrapped wordmark.
 
 - **Primary color:** Cyanotype blue `#1d4dba` (light), `#4d8aff` (dark)
 - **Light surface:** `#ffffff`  /  **Dark surface:** `#0a1230` (Readyfuels navy)
@@ -148,8 +148,8 @@ Tokens live in `src/style.css`. Light is the default; `[data-theme='dark']` over
 
 - The regional hospitality client (referenced under pro-bono engagements) must NOT be named anywhere in copy, alt text, links, schema, or comments. Refer to it generically (e.g. *regional hospitality client*).
 - Spark / sparkwv.org, NewForce, and Bridging Innovations Morgantown are public references and may be named.
-- Readyfuels (https://readyfuels.com) and Nous Research (https://nousresearch.com) are explicitly named external organizations with permission to reference. Always link with `target="_blank" rel="noopener noreferrer"`.
-- The site actively signals an open job search (full-time Data Scientist / ML Engineer roles) alongside availability for scoped consulting engagements.
+- Readyfuels (https://readyfuels.com) may be named as a former employer. Client systems are described generically (internal operations application); never name the client site or facility. Always link with `target="_blank" rel="noopener noreferrer"`.
+- The site positions Jacob as an IT consultant (Chandlar's Enterprises) available for scoped engagements.
 
 ---
 
@@ -164,6 +164,6 @@ MIT — see [LICENSE](LICENSE).
 ## Contact
 
 - Email: [jacobcsmithd@gmail.com](mailto:jacobcsmithd@gmail.com)
-- Phone: [(304) 473-9980](tel:+13044739980)
+- Phone: [(304) 904-0417](tel:+13049040417)
 - LinkedIn: [linkedin.com/in/jacob-c-smith](https://linkedin.com/in/jacob-c-smith)
 - GitHub: [github.com/Jacobcdsmith](https://github.com/Jacobcdsmith)

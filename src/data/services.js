@@ -18,13 +18,13 @@ export const services = [
       'Optional retainer for iteration, training, and on-call analysis',
     ],
     proofUrl: 'https://readyfuels.com',
-    proofLabel: 'Recent delivery: 1,135-formula safety + KPI workbook for Readyfuels (WVRTP).',
+    proofLabel: 'Recent delivery: 105-formula safety + KPI workbook for Readyfuels.',
   },
   {
     slug: 'ai-red-teaming',
     title: 'AI Red-Teaming & Safety Reviews',
     summary:
-      'Adversarial testing of LLM-powered features and agent stacks: prompt injection, jailbreaks, agentic loops, and tool-use exploits — by someone who has built and shipped a red-team subagent as part of a delivered system.',
+      'Adversarial testing of LLM-powered features and agent stacks: prompt injection, jailbreaks, agentic loops, and tool-use exploits — by someone who builds agent systems and tests his own first.',
     forWho: 'Product teams shipping AI features who need an outside reviewer before launch.',
     deliverables: [
       'Threat model document tailored to your architecture',
@@ -37,8 +37,7 @@ export const services = [
       '1–3 week engagement depending on surface area',
       'Findings report and live walkthrough with your team',
     ],
-    proofUrl: 'https://nousresearch.com',
-    proofLabel: 'Delivery example: red-team subagent inside the Hermes plugin for Nous Research.',
+    proofLabel: 'Built and tested on my own agent stacks first.',
   },
   {
     slug: 'local-first-ai',

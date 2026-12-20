@@ -1,14 +1,14 @@
 # Jacob C. Smith Portfolio
 
 ## Project Overview
-Public-facing professional site and blog for Jacob C. Smith — **data scientist and ML engineer** based in Buckhannon, West Virginia, transitioning from seven years of enterprise sales and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Tagline: *"I turn messy, high-dimensional data into decisions and systems that ship."*
+Public-facing professional site and blog for Jacob C. Smith — **IT consultant** based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Tagline: *"I turn messy, high-dimensional data into decisions and systems that ship."*
 
-Primary positioning is an **active job search** for full-time Data Scientist / ML Engineer roles (résumé front-and-center, `profile.availability` surfaced in the hero). Alongside that: data/ML projects (CONSIM GPU-accelerated signal processing, the GitHub Language Analysis Platform capstone), shipped client work — the WVRTP facility inspection system for **Readyfuels** (https://readyfuels.com) and the **Hermes plugin** for **Nous Research** (https://nousresearch.com) — and local-first AI/agent infrastructure (JCLAW, kairos). Scoped consulting engagements (the four service pillars: operational analytics, AI red-teaming, local-first AI systems, systems audits) remain available as a secondary offering, not the headline identity.
+Primary positioning is **IT consulting** through Chandlar's Enterprises (résumé front-and-center, `profile.availability` surfaced in the hero). Alongside that: data/ML projects (CONSIM signal processing, the GitHub Language Analysis Platform capstone), shipped client work — an internal operations and compliance application for **Readyfuels** (https://readyfuels.com)  — and local-first AI/agent infrastructure (JCLAW, kairos). Scoped consulting engagements (the four service pillars: operational analytics, AI red-teaming, local-first AI systems, systems audits) remain available as a secondary offering, not the headline identity.
 
 Audiences: employers & recruiters (résumé, projects, shipped work — primary), clients & teams (analytics / AI engagements — secondary), and researchers & builders (the writing).
 
 ## Aesthetic
-Archival / cyanotype-blue, monospace-heavy. Inspired by **nousresearch.com** (white background, ALL-CAPS monospace headings, dashed dividers, underlined section titles) and **readyfuels.com** (navy dark mode, bracket-wrapped wordmark `[JACOB C. SMITH]`). Square corners (radius 0–2px), no shadows, JetBrains Mono is the primary heading face with Inter for body prose. Cyanotype blue `#1d4dba` is the single accent color across light mode; dark mode is Readyfuels-style navy `#0a1230` with brighter blue `#4d8aff`. Default theme follows OS preference but falls back to light.
+Archival / cyanotype-blue, monospace-heavy. Archival styling (white background, ALL-CAPS monospace headings, dashed dividers, underlined section titles) (navy dark mode, bracket-wrapped wordmark `[JACOB C. SMITH]`). Square corners (radius 0–2px), no shadows, JetBrains Mono is the primary heading face with Inter for body prose. Cyanotype blue `#1d4dba` is the single accent color across light mode; dark mode is Readyfuels-style navy `#0a1230` with brighter blue `#4d8aff`. Default theme follows OS preference but falls back to light.
 
 ## Tech Stack
 - **Framework:** React 19 + React Router 7
@@ -60,10 +60,10 @@ Archival / cyanotype-blue, monospace-heavy. Inspired by **nousresearch.com** (wh
 
 ## Routes
 - `/` Home — hero ("messy, high-dimensional data into decisions that ship" voice + employer/client/peer audience trio + 3 pillars), TL;DR, services preview (4 pillars), recent posts, selected delivery (3 testimonial cards), FAQ, newsletter, CTA
-- `/about` About bio + résumé download (ML & stats, data & analytics, deep learning/GPU, AI/agent systems, web/industrial, embedded skill clusters)
-- `/services` Four scoped offerings (Operational Analytics / AI Red-Teaming / Local-First AI / Systems Audits & Decision Architecture) with proof links to Readyfuels and Nous Research embedded as evidence — positioned as secondary to the job search
-- `/projects` Project showcase (GitHub Language Analysis Platform, CONSIM, WVRTP, JCLAW, Hermes plugin, kairos, agent-flow-canvas, Wave Analyzer, NIGHTMARE pentesting suite, UNIHIKER K10, ESP32-S3, this site, pro bono engagements). Featured "How it works" section above the grid renders an interactive `AgentGatewaySchematic` (cyanotype blueprint SVG; CLIENT → WS GATEWAY → SOUL.md → ROUTER → CODEGEN/RED-TEAM/RESOURCE → TOOL CALLS → RESPONSE) with three CSS-keyframe-animated request packets, hover-to-pause, click-to-reveal node detail, keyboard reachable, `prefers-reduced-motion` respected, screen-reader fallback list, light + dark theme.
-- `/experience` Career timeline (FleetPride, Cole Truck Parts, NewForce Cohort 11, data/ML projects, Readyfuels + Nous Research delivery, Bridging Innovations) + résumé download
+- `/about` About bio + résumé download (ML & stats, data & analytics, machine learning, AI/agent systems, web/industrial, embedded skill clusters)
+- `/services` Four scoped offerings (Operational Analytics / AI Red-Teaming / Local-First AI / Systems Audits & Decision Architecture) with proof links to Readyfuels embedded as evidence — positioned as secondary to the job search
+- `/projects` Project showcase (GitHub Language Analysis Platform, CONSIM, internal operations application, JCLAW, kairos, agent-flow-canvas, Wave Analyzer, NIGHTMARE pentesting suite, UNIHIKER K10, ESP32-S3, this site, pro bono engagements). Featured "How it works" section above the grid renders an interactive `AgentGatewaySchematic` (cyanotype blueprint SVG; CLIENT → WS GATEWAY → SOUL.md → ROUTER → CODEGEN/RED-TEAM/RESOURCE → TOOL CALLS → RESPONSE) with three CSS-keyframe-animated request packets, hover-to-pause, click-to-reveal node detail, keyboard reachable, `prefers-reduced-motion` respected, screen-reader fallback list, light + dark theme.
+- `/experience` Career timeline (FleetPride, Cole Truck Parts, NewForce Cohort 11, data/ML projects, Readyfuels delivery, Bridging Innovations) + résumé download
 - `/contact` Contact methods, free discovery call, NDAs welcome
 - `/blog` Blog index with search, category filters, featured post
 - `/blog/:slug` Blog post with reading time, tags, social share, related posts
@@ -94,7 +94,7 @@ Archival / cyanotype-blue, monospace-heavy. Inspired by **nousresearch.com** (wh
 
 ## Known placeholders / follow-ups
 - `public/jacob-c-smith-resume.pdf` — real one-page résumé rendered from `scripts/resume/resume.html` (Chromium print-to-PDF). Keep both in sync with `src/data/profile.js` / Experience.
-- WVRTP case study — done: `blog/posts/wvrtp-satellites-to-street-signs.md`, linked from the Projects page WVRTP card.
+- internal operations application case study — done: `blog/posts/satellites-to-street-signs.md`, linked from the Projects page internal operations application card.
 - `VITE_BUTTONDOWN_USERNAME` — wired into `.github/workflows/deploy.yml` as `${{ vars.VITE_BUTTONDOWN_USERNAME }}`, but the repository variable itself still needs to be set (Settings → Secrets and variables → Actions → Variables) with the real Buttondown username. Until then the build gets an empty value and the newsletter form falls back to `mailto:`.
 - Google Search Console / Bing Webmaster verification — not yet done (requires the account owner). Placeholder `<meta>` tags are commented out in `index.html` and `scripts/generate-blog-pages.mjs`'s `routeShell` head — uncomment and fill in the real verification codes once the properties exist, then submit `https://jacobcdsmith.github.io/sitemap.xml` in both.
 - Per-post OG images (`scripts/generate-blog-pages.mjs` → `postOgSvg`) are still SVG, not PNG. The site-wide default (`og-default.png`) was converted since it's what most link unfurlers (LinkedIn, Slack, iMessage) hit; per-post images are lower-traffic and would need a headless-render step added to the build (not currently a project dependency).
@@ -117,7 +117,7 @@ Archival / cyanotype-blue, monospace-heavy. Inspired by **nousresearch.com** (wh
 ## Anonymization & naming rules
 - The regional hospitality client (referenced under pro-bono engagements) must NOT be named anywhere in copy, alt text, links, schema, or comments. Refer to it generically (e.g. "regional hospitality client").
 - Spark / sparkwv.org, NewForce, and Bridging Innovations Morgantown are public references and may be named.
-- Readyfuels (https://readyfuels.com) and Nous Research (https://nousresearch.com) are explicitly named external organizations with permission to reference. Always link with `target="_blank" rel="noopener noreferrer"`.
+- Readyfuels (https://readyfuels.com) may be named as a former employer. Client systems are described generically (internal operations application); never name the client site or facility. Always link with `target="_blank" rel="noopener noreferrer"`.
 - The site does not advertise an active W-2 job search; positioning is independent practice taking engagements.
 
 ## Snapshot / restore points
