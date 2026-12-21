@@ -340,7 +340,7 @@ function staticRoutes(posts) {
         eyebrow: `IT Consultant · Buckhannon, WV`,
         title: 'I turn messy, high-dimensional data into decisions and systems that ship.',
         lead: 'IT consultant with seven years of enterprise sales behind him and applied analytics and IT work since. Computer and network support, websites, data and spreadsheets, and practical automation — for small businesses, nonprofits, and community lenders.',
-        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia, He runs Chandlar's Enterprises: computer and network support, websites, data and spreadsheets, and practical automation. Before that, seven years of enterprise sales and account management (FleetPride, Cole Truck Parts), the NewForce Cohort 11 data analytics program, and an internal operations and compliance application built for Readyfuels. Available for IT consulting engagements.',
+        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. He runs Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation. Before that, seven years of enterprise sales and account management (FleetPride, Cole Truck Parts), the NewForce Cohort 11 data analytics program, and an internal operations and compliance application built for Readyfuels. Available for IT consulting engagements.',
         body: `
           <p style="margin:1.5rem 0;">
             <a href="/jacob-c-smith-resume.pdf" style="color:#1d4dba;font-weight:500;">Download résumé →</a> &nbsp;
@@ -366,7 +366,7 @@ function staticRoutes(posts) {
         eyebrow: 'About',
         title: 'Jacob C. Smith.',
         lead: 'IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and applied analytics and IT work since.',
-        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. After seven years in enterprise sales and account management (FleetPride, Cole Truck Parts), he completed the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar's Enterprises and built an internal operations and compliance application for Readyfuels. Available for IT consulting engagements.',
+        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. After seven years in enterprise sales and account management (FleetPride, Cole Truck Parts), he completed the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar\'s Enterprises and built an internal operations and compliance application for Readyfuels. Available for IT consulting engagements.',
         body: `<p>Seven years in enterprise sales and account management taught me how decisions actually get made inside a business — what data gets trusted, what gets ignored, and why. The NewForce Cohort 11 data analytics program gave me the tools to build the systems that should have existed the whole time: SQL, Python, statistical modeling, and dashboard architecture that stakeholders actually use.</p>
         <p>On the ML side, <strong>CONSIM</strong> is a framework for real-time pattern detection in high-dimensional time-series data using PyTorch and JAX, with phase-coherence tracking and spectral-analysis modules for streaming anomaly detection. The <strong>GitHub Language Analysis Platform</strong> is a data-analysis capstone spanning 1,200+ repositories, from ANOVA-backed language comparisons to an interactive React/Plotly dashboard.</p>
         <p>On the delivery side: for <strong>Readyfuels</strong> I shipped an internal operations and compliance application — a React/Vite/TypeScript app on Vercel with QR-driven capture and Power Automate pipelines — alongside a 105-formula safety + KPI Excel workbook used by operators in the field. I also maintain <strong>JCLAW</strong> and <strong>kairos</strong>, local-first AI/agent infrastructure built so data never has to leave the room.</p>
@@ -446,13 +446,13 @@ function staticRoutes(posts) {
     {
       path: '/experience',
       title: 'Experience',
-      description: 'Career transition from enterprise sales (FleetPride, Cole Truck Parts) into IT consulting and analytics via NewForce Cohort 11; signal processing and analytics (CONSIM); internal operations application for Readyfuels; owner of Chandlar's Enterprises.',
+      description: 'Career transition from enterprise sales (FleetPride, Cole Truck Parts) into IT consulting and analytics via NewForce Cohort 11; signal processing and analytics (CONSIM); internal operations application for Readyfuels; owner of Chandlar\'s Enterprises.',
       jsonLd: [bcrumb([{ name: 'Home', url: BASE_URL }, { name: 'Experience', url: `${BASE_URL}/experience` }])],
       visibleBody: visibleBlock({
         eyebrow: 'Experience',
         title: 'Selected work.',
         lead: 'A short version. For the long version, download the résumé or email for references on specific engagements.',
-        tldr: 'Jacob C. Smith spent seven years in enterprise sales and account management (FleetPride, Cole Truck Parts) before completing the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar's Enterprises and built an internal operations and compliance application for Readyfuels. Available for IT consulting engagements.',
+        tldr: 'Jacob C. Smith spent seven years in enterprise sales and account management (FleetPride, Cole Truck Parts) before completing the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar\'s Enterprises and built an internal operations and compliance application for Readyfuels. Available for IT consulting engagements.',
         body: `<p><a href="/jacob-c-smith-resume.pdf" style="color:#1d4dba;">Download résumé →</a></p>`,
       }),
     },
