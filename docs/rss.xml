@@ -12,7 +12,7 @@
       <link>https://jacobcdsmith.github.io/blog/satellites-to-street-signs/</link>
       <guid>https://jacobcdsmith.github.io/blog/satellites-to-street-signs/</guid>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-      <description>A case study on an internal operations and compliance application for Readyfuels: how a static React SPA proves an inspector is physically on-site using the browser Geolocation API, OpenStreetMap reverse-geocoding, and a backend-free pipeline straight into Microsoft 365.</description>
+      <description>A case study on an internal operations and compliance application: how a static React SPA proves an inspector is physically on-site using the browser Geolocation API, OpenStreetMap reverse-geocoding, and a backend-free pipeline straight into Microsoft 365.</description>
       <category>case-study</category>
       <category>react</category>
       <category>geolocation</category>

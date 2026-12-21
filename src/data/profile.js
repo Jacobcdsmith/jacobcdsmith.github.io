@@ -4,7 +4,7 @@ export const profile = {
   role: 'IT Consultant',
   tagline: 'I turn messy, high-dimensional data into decisions and systems that ship.',
   subtagline:
-    'IT consultant for community lenders, nonprofits, and small businesses: computer and network support, websites, data and spreadsheets, and practical automation. Seven years of enterprise sales and account management behind me, applied analytics and IT work since, including an internal operations application for Readyfuels. NewForce Cohort 11 graduate.',
+    'IT consultant for community lenders, nonprofits, and small businesses: computer and network support, websites, data and spreadsheets, and practical automation. Seven years of enterprise sales and account management behind me, applied analytics and IT work since, including an internal operations application. NewForce Cohort 11 graduate.',
   location: 'Buckhannon, West Virginia',
   email: 'jacobcsmithd@gmail.com',
   phone: '+13049040417',
@@ -16,7 +16,7 @@ export const profile = {
   siteUrl: 'https://jacobcdsmith.github.io',
   availability: 'Available for IT consulting engagements',
   authorBio:
-    'IT consultant based in Buckhannon, West Virginia. I run Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation for community lenders, nonprofits, and small businesses. Before that, seven years of enterprise sales and account management (FleetPride, Cole Truck Parts), then the NewForce Cohort 11 data analytics program and data/IT work including an internal operations and compliance application for Readyfuels.',
+    'IT consultant based in Buckhannon, West Virginia. I run Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation for community lenders, nonprofits, and small businesses. Before that, seven years of enterprise sales and account management, then the NewForce Cohort 11 data analytics program and data/IT work including an internal operations and compliance application.',
   audiences: [
     {
       key: 'employers',

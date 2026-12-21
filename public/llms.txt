@@ -5,7 +5,7 @@
 > spreadsheets, and practical automation for community lenders, nonprofits,
 > and small businesses. Background: seven years of enterprise sales and
 > account management, then applied analytics and IT work, including an
-> internal operations and compliance application built for Readyfuels.
+> internal operations and compliance application.
 > NewForce Cohort 11 graduate (July-December 2025).
 
 ## About
@@ -18,11 +18,11 @@
 - Availability: Available for IT consulting engagements; also available for scoped analytics and automation work
 
 ## Background
-- 2018-2020: Sales Agent, U.S. Cellular
-- 2021-2022: Outside Sales Representative, Cole Truck Parts
-- September 2022-June 2024: Account Manager, FleetPride
+- 2018-2020: Sales Agent (wireless retail)
+- 2021-2022: Outside Sales Representative (commercial accounts)
+- September 2022-June 2024: Account Manager (commercial accounts)
 - July-December 2025: NewForce Cohort 11 data analytics program, Mountwest Community & Technical College
-- September 2025-July 2026: Data Analyst and Developer, Readyfuels
+- September 2025-July 2026: Data Analyst and Developer (internal operations application)
 - October 2026-present: Owner, Chandlar's Enterprises
 
 ## Projects
@@ -36,7 +36,7 @@
   operator (Python).
 - Traffic crash analysis: 218,319 municipal traffic-accident records
   analyzed in Excel by time, location, and collision type.
-- Internal operations and compliance application (Readyfuels):
+- Internal operations and compliance application:
   React/Vite/TypeScript with QR-driven capture, browser geolocation
   validation, a Power Automate pipeline into Excel, and companion
   workbooks for field safety scoring and KPIs (105 formulas).

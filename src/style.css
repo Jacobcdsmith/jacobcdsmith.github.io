@@ -64,7 +64,7 @@
   --transition: 160ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* ---------- Dark mode (Readyfuels navy) ---------- */
+/* ---------- Dark mode (deep navy) ---------- */
 :root[data-theme='dark'] {
   --color-primary: #4d8aff;
   --color-primary-strong: #6b9bff;
@@ -1268,7 +1268,7 @@ main { flex: 1; }
   a { color: black; text-decoration: underline; }
 }
 
-/* ---------- Archival aesthetic overrides (archival + Readyfuels DNA) ---------- */
+/* ---------- Archival aesthetic overrides (archival DNA) ---------- */
 
 /* Tighter top border on header — dashed underline like archival */
 .site-header { border-bottom: 1px dashed var(--border); }

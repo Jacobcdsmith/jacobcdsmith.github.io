@@ -340,7 +340,7 @@ function staticRoutes(posts) {
         eyebrow: `IT Consultant · Buckhannon, WV`,
         title: 'I turn messy, high-dimensional data into decisions and systems that ship.',
         lead: 'IT consultant with seven years of enterprise sales behind him and applied analytics and IT work since. Computer and network support, websites, data and spreadsheets, and practical automation — for small businesses, nonprofits, and community lenders.',
-        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. He runs Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation. Before that, seven years of enterprise sales and account management (FleetPride, Cole Truck Parts), the NewForce Cohort 11 data analytics program, and an internal operations and compliance application built for Readyfuels. Available for IT consulting engagements.',
+        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. He runs Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation. Before that, seven years of enterprise sales and account management, the NewForce Cohort 11 data analytics program, and an internal operations and compliance application. Available for IT consulting engagements.',
         body: `
           <p style="margin:1.5rem 0;">
             <a href="/jacob-c-smith-resume.pdf" style="color:#1d4dba;font-weight:500;">Download résumé →</a> &nbsp;
@@ -350,7 +350,7 @@ function staticRoutes(posts) {
           <h2 style="font-family:'JetBrains Mono',monospace;text-transform:uppercase;font-size:1.1rem;letter-spacing:0.05em;margin:2rem 0 0.85rem;color:#0a0f1f;">Three things I do</h2>
           <ul style="padding-left:1.2rem;color:#0a0f1f;">
             <li><strong>Applied data science &amp; ML</strong> — signal processing (CONSIM), predictive models, and analysis capstones across 1,200+ repos.</li>
-            <li><strong>Operational analytics</strong> — dashboards, forecasts, and KPI / safety formula systems shipped for Readyfuels.</li>
+            <li><strong>Operational analytics</strong> — dashboards, forecasts, and KPI / safety formula systems shipped.</li>
             <li><strong>Local-first AI tools</strong> — JCLAW, kairos, and agent/MCP infrastructure built so data never has to leave the room.</li>
           </ul>
           <p><a href="/services" style="color:#1d4dba;">See all services →</a></p>
@@ -366,10 +366,10 @@ function staticRoutes(posts) {
         eyebrow: 'About',
         title: 'Jacob C. Smith.',
         lead: 'IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and applied analytics and IT work since.',
-        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. After seven years in enterprise sales and account management (FleetPride, Cole Truck Parts), he completed the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar\'s Enterprises and built an internal operations and compliance application for Readyfuels. Available for IT consulting engagements.',
+        tldr: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. After seven years in enterprise sales and account management, he completed the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar\'s Enterprises and built an internal operations and compliance application. Available for IT consulting engagements.',
         body: `<p>Seven years in enterprise sales and account management taught me how decisions actually get made inside a business — what data gets trusted, what gets ignored, and why. The NewForce Cohort 11 data analytics program gave me the tools to build the systems that should have existed the whole time: SQL, Python, statistical modeling, and dashboard architecture that stakeholders actually use.</p>
         <p>On the ML side, <strong>CONSIM</strong> is a framework for real-time pattern detection in high-dimensional time-series data using PyTorch and JAX, with phase-coherence tracking and spectral-analysis modules for streaming anomaly detection. The <strong>GitHub Language Analysis Platform</strong> is a data-analysis capstone spanning 1,200+ repositories, from ANOVA-backed language comparisons to an interactive React/Plotly dashboard.</p>
-        <p>On the delivery side: for <strong>Readyfuels</strong> I shipped an internal operations and compliance application — a React/Vite/TypeScript app on Vercel with QR-driven capture and Power Automate pipelines — alongside a 105-formula safety + KPI Excel workbook used by operators in the field. I also maintain <strong>JCLAW</strong> and <strong>kairos</strong>, local-first AI/agent infrastructure built so data never has to leave the room.</p>
+        <p>On the delivery side, I shipped an internal operations and compliance application — a React/Vite/TypeScript app on Vercel with QR-driven capture and Power Automate pipelines — alongside a 105-formula safety + KPI Excel workbook used by operators in the field. I also maintain <strong>JCLAW</strong> and <strong>kairos</strong>, local-first AI/agent infrastructure built so data never has to leave the room.</p>
         <p><a href="/jacob-c-smith-resume.pdf" style="color:#1d4dba;">Download résumé →</a></p>`,
       }),
     },
@@ -387,9 +387,9 @@ function staticRoutes(posts) {
         eyebrow: 'Services',
         title: 'Engagements that ship.',
         lead: 'Four ways I work with teams. Each one is scoped, time-bound, and produces an artifact your team owns.',
-        tldr: 'Operational analytics engagements (proven on the internal operations work for Readyfuels), AI red-teaming and safety reviews (built and tested on my own agent stacks first), local-first AI systems (JCLAW + MCP infrastructure), and systems audits / decision-architecture work. Most engagements are 2–4 weeks with optional retainer.',
+        tldr: 'Operational analytics engagements (proven on the internal operations work), AI red-teaming and safety reviews (built and tested on my own agent stacks first), local-first AI systems (JCLAW + MCP infrastructure), and systems audits / decision-architecture work. Most engagements are 2–4 weeks with optional retainer.',
         body: `<ul style="padding-left:1.2rem;color:#0a0f1f;">
-          <li><strong>Operational analytics</strong> — proof case: <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer" style="color:#1d4dba;">Readyfuels</a> (internal operations and compliance application + 105-formula safety / KPI workbook).</li>
+          <li><strong>Operational analytics</strong> — proof case: internal operations work (internal operations and compliance application + 105-formula safety / KPI workbook).</li>
           <li><strong>AI red-teaming &amp; safety reviews</strong> — built and tested on my own agent stacks first.</li>
           <li><strong>Local-first AI systems</strong> — JCLAW, MCPStarfleetCommand, local WebSocket MCP gateway.</li>
           <li><strong>Systems audits &amp; decision architecture</strong> — for founders and ops leaders who need an outside systems-thinker to map what’s actually happening and what to do next.</li>
@@ -400,17 +400,17 @@ function staticRoutes(posts) {
     {
       path: '/projects',
       title: 'Projects',
-      description: 'GitHub Language Analysis Platform, CONSIM signal processing, internal operations and compliance application (Readyfuels), JCLAW agentic runtime, kairos, Wave Analyzer, a red-teaming console, plus embedded and operational analytics work.',
+      description: 'GitHub Language Analysis Platform, CONSIM signal processing, internal operations and compliance application, JCLAW agentic runtime, kairos, Wave Analyzer, a red-teaming console, plus embedded and operational analytics work.',
       jsonLd: [bcrumb([{ name: 'Home', url: BASE_URL }, { name: 'Projects', url: `${BASE_URL}/projects` }])],
       visibleBody: visibleBlock({
         eyebrow: 'Projects',
         title: 'Things I’m building.',
         lead: 'A mix of data analysis capstones, signal processing and analytics, shipped client work, and agent / local-first AI infrastructure.',
-        tldr: 'Data & ML: the GitHub Language Analysis Platform (1,200+ repo capstone) and CONSIM, a signal-processing framework built with PyTorch/JAX. Industrial: an internal operations and compliance application for Readyfuels. Agent infrastructure: JCLAW and kairos, a local-first knowledge tool. Also: an Android RF/audio spectrum analyzer, a red-teaming console, and embedded work on the UNIHIKER K10 and ESP32-S3. Most paid client work is operational analytics under NDA.',
+        tldr: 'Data & ML: the GitHub Language Analysis Platform (1,200+ repo capstone) and CONSIM, a signal-processing framework built with PyTorch/JAX. Industrial: an internal operations and compliance application. Agent infrastructure: JCLAW and kairos, a local-first knowledge tool. Also: an Android RF/audio spectrum analyzer, a red-teaming console, and embedded work on the UNIHIKER K10 and ESP32-S3. Most paid client work is operational analytics under NDA.',
         body: `<ul style="padding-left:1.2rem;color:#0a0f1f;">
           <li><strong>GitHub Language Analysis Platform</strong> — data-analysis capstone across 1,200+ repos; Jupyter notebook pipeline feeding a React/Plotly dashboard. <a href="https://git-hub-language-capstone.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:#1d4dba;">Live demo</a>.</li>
           <li><strong>CONSIM</strong> — framework for real-time pattern detection in high-dimensional time-series data.</li>
-          <li><strong>Internal Operations Application (Readyfuels)</strong> — React/Vite/TypeScript on Vercel for <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer" style="color:#1d4dba;">Readyfuels</a>; QR + Power Automate; companion 105-formula safety + KPI workbook. <a href="/blog/satellites-to-street-signs" style="color:#1d4dba;">Read the case study</a>.</li>
+          <li><strong>Internal Operations Application</strong> — React/Vite/TypeScript on Vercel; QR + Power Automate; companion 105-formula safety + KPI workbook. <a href="/blog/satellites-to-street-signs" style="color:#1d4dba;">Read the case study</a>.</li>
           <li><strong>JCLAW</strong> — SQLite-backed agentic runtime with multi-provider routing, MCP, branching, evals.</li>
           <li><strong>kairos</strong> — local-first knowledge workspace; explicit, typed, provenance-first search with zero embeddings.</li>
           <li><strong>agent-flow-canvas</strong> — browser-based visual builder for AI agent workflows, zero backend.</li>
@@ -446,13 +446,13 @@ function staticRoutes(posts) {
     {
       path: '/experience',
       title: 'Experience',
-      description: 'Career transition from enterprise sales (FleetPride, Cole Truck Parts) into IT consulting and analytics via NewForce Cohort 11; signal processing and analytics (CONSIM); internal operations application for Readyfuels; owner of Chandlar\'s Enterprises.',
+      description: 'Career transition from enterprise sales into IT consulting and analytics via NewForce Cohort 11; signal processing and analytics (CONSIM); internal operations application; owner of Chandlar\'s Enterprises.',
       jsonLd: [bcrumb([{ name: 'Home', url: BASE_URL }, { name: 'Experience', url: `${BASE_URL}/experience` }])],
       visibleBody: visibleBlock({
         eyebrow: 'Experience',
         title: 'Selected work.',
         lead: 'A short version. For the long version, download the résumé or email for references on specific engagements.',
-        tldr: 'Jacob C. Smith spent seven years in enterprise sales and account management (FleetPride, Cole Truck Parts) before completing the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar\'s Enterprises and built an internal operations and compliance application for Readyfuels. Available for IT consulting engagements.',
+        tldr: 'Jacob C. Smith spent seven years in enterprise sales and account management before completing the NewForce Cohort 11 data analytics program (July-December 2025). He now runs Chandlar\'s Enterprises and built an internal operations and compliance application. Available for IT consulting engagements.',
         body: `<p><a href="/jacob-c-smith-resume.pdf" style="color:#1d4dba;">Download résumé →</a></p>`,
       }),
     },
@@ -674,7 +674,7 @@ function generateLlmsFull(posts) {
   out += `\nGenerated: ${new Date().toISOString()}\n`
   out += `Site: ${BASE_URL}\n\n`
   out += `## About\n`
-  out += `Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Builds signal-processing work (CONSIM) and production analytics; has shipped an internal operations and compliance application for Readyfuels. Also maintains JCLAW and kairos, local-first AI/agent infrastructure. Available for IT consulting engagements.\n\n`
+  out += `Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management into applied analytics and machine learning via the NewForce Cohort 11 data science program. Builds signal-processing work (CONSIM) and production analytics; has shipped an internal operations and compliance application. Also maintains JCLAW and kairos, local-first AI/agent infrastructure. Available for IT consulting engagements.\n\n`
   out += `Practice areas: data science and ML engineering, operational analytics, AI red-teaming and safety reviews, and local-first AI systems.\n\n`
   out += `Contact: jacobcsmithd@gmail.com · (304) 904-0417 · github.com/Jacobcdsmith · linkedin.com/in/jacob-c-smith\n\n`
   out += `## Research & IP\n`

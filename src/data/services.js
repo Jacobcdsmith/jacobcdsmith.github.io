@@ -17,8 +17,8 @@ export const services = [
       '2-week scoped pilot with one shipped artifact',
       'Optional retainer for iteration, training, and on-call analysis',
     ],
-    proofUrl: 'https://readyfuels.com',
-    proofLabel: 'Recent delivery: 105-formula safety + KPI workbook for Readyfuels.',
+    proofUrl: '/blog/satellites-to-street-signs',
+    proofLabel: 'Recent delivery: 105-formula safety + KPI workbook.',
   },
   {
     slug: 'ai-red-teaming',

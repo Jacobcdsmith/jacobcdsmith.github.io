@@ -4,7 +4,7 @@
     "title": "From Satellites to Street Signs: How the Inspection App Finds You",
     "date": "2026-07-26",
     "category": "Engineering",
-    "excerpt": "A case study on an internal operations and compliance application for Readyfuels: how a static React SPA proves an inspector is physically on-site using the browser Geolocation API, OpenStreetMap reverse-geocoding, and a backend-free pipeline straight into Microsoft 365.",
+    "excerpt": "A case study on an internal operations and compliance application: how a static React SPA proves an inspector is physically on-site using the browser Geolocation API, OpenStreetMap reverse-geocoding, and a backend-free pipeline straight into Microsoft 365.",
     "tags": ["case-study", "react", "geolocation", "power-automate", "industrial"]
   },
   {

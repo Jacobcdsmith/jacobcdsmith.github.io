@@ -66,10 +66,9 @@ export default function About() {
             <p className="answer-box-label">TL;DR</p>
             <p>
               <strong>{profile.name}</strong> is an IT consultant based in{' '}
-              {profile.location}. After seven years in enterprise sales and account management
-              (FleetPride, Cole Truck Parts), he completed the NewForce Cohort 11 data analytics
+              {profile.location}. After seven years in enterprise sales and account management, he completed the NewForce Cohort 11 data analytics
               program (July-December 2025). He now runs Chandlar's Enterprises and built an internal
-              operations and compliance application for <strong>Readyfuels</strong>.
+              operations and compliance application.
             </p>
           </aside>
           <div className="hero-actions">
@@ -99,7 +98,7 @@ export default function About() {
               React/Plotly dashboard.
             </p>
             <p>
-              On the delivery side: for <strong>Readyfuels</strong> I shipped an internal operations and compliance application — a React/Vite/TypeScript app on Vercel with QR-driven capture and
+              On the delivery side, I shipped an internal operations and compliance application — a React/Vite/TypeScript app on Vercel with QR-driven capture and
               Power Automate pipelines — alongside a 105-formula Excel workbook for field safety
               scoring and KPIs. I also built agent tooling: a
               three-subagent stack (codegen, red-team, resource-gathering) running under a

@@ -1,7 +1,7 @@
 export const homeFaq = [
   {
     q: 'Who is Jacob C. Smith?',
-    a: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. He runs Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation for community lenders, nonprofits, and small businesses. Before that: seven years of enterprise sales and account management (FleetPride, Cole Truck Parts), the NewForce Cohort 11 data analytics program, and data/IT work including an internal operations and compliance application for Readyfuels.',
+    a: 'Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia. He runs Chandlar\'s Enterprises: computer and network support, websites, data and spreadsheets, and practical automation for community lenders, nonprofits, and small businesses. Before that: seven years of enterprise sales and account management, the NewForce Cohort 11 data analytics program, and data/IT work including an internal operations and compliance application.',
   },
   {
     q: 'What is Jacob looking for?',
@@ -9,7 +9,7 @@ export const homeFaq = [
   },
   {
     q: 'What is Jacob currently working on?',
-    a: 'CONSIM, a signal-processing framework; the GitHub Language Analysis Platform, a data-analysis capstone across 1,200+ repositories; an internal operations and compliance application and a 105-formula safety + KPI Excel workbook for Readyfuels; and JCLAW / kairos on the local-first AI infrastructure side.',
+    a: 'CONSIM, a signal-processing framework; the GitHub Language Analysis Platform, a data-analysis capstone across 1,200+ repositories; an internal operations and compliance application and a 105-formula safety + KPI Excel workbook; and JCLAW / kairos on the local-first AI infrastructure side.',
   },
   {
     q: 'What is CONSIM?',

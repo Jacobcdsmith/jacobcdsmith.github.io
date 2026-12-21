@@ -4,7 +4,7 @@ Generated: 2026-08-16T02:44:36.993Z
 Site: https://jacobcdsmith.github.io
 
 ## About
-Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Builds signal-processing work (CONSIM) and production analytics; has shipped an internal operations and compliance application for Readyfuels. Also maintains JCLAW and kairos, local-first AI/agent infrastructure. Available for IT consulting engagements.
+Jacob C. Smith is an IT consultant based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management into applied analytics and machine learning via the NewForce Cohort 11 data science program. Builds signal-processing work (CONSIM) and production analytics; has shipped an internal operations and compliance application. Also maintains JCLAW and kairos, local-first AI/agent infrastructure. Available for IT consulting engagements.
 
 Practice areas: data science and ML engineering, operational analytics, AI red-teaming and safety reviews, and local-first AI systems.
 
@@ -80,7 +80,7 @@ By layering satellite data, an open-source reverse-geocoder, and low-code cloud 
 
 ---
 
-Built for Readyfuels. More on the delivery side of this project is in Projects.
+Built. More on the delivery side of this project is in Projects.
 
 ---
 

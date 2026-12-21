@@ -12,7 +12,7 @@ const items = [
     location: 'Buckhannon, WV (remote, worldwide)',
     bullets: [
       'Local practice offering flat-rate repair work — diagnostics, virus cleanup, SSD and RAM installs, and data recovery — alongside IT support, fixed-price websites, and small-business analytics.',
-      'Data Analyst and Developer at Readyfuels (September 2025 — July 2026): built an internal operations and compliance application with QR-driven capture, browser geolocation validation, and a Power Automate pipeline into Excel, plus companion workbooks for field safety scoring and KPIs (105 formulas).',
+      'Data Analyst and Developer (September 2025 — July 2026): built an internal operations and compliance application with QR-driven capture, browser geolocation validation, and a Power Automate pipeline into Excel, plus companion workbooks for field safety scoring and KPIs (105 formulas).',
       'Local-first AI/agent infrastructure: JCLAW (SQLite-backed agentic runtime) and kairos (provenance-first local knowledge tool).',
       'Operational analytics engagements: SQL, Python, BI dashboards, forecasts, and decision systems for ops leaders and small teams.',
       'Pro bono digital infrastructure: regional hospitality client (ecommerce platform pivot evaluation) and Spark / sparkwv.org (zero-downtime email infrastructure migration to Google Workspace).',
@@ -32,7 +32,7 @@ const items = [
   },
   {
     title: 'Account Manager',
-    org: 'FleetPride',
+    org: 'Enterprise sales — commercial accounts',
     period: 'September 2022 — June 2024',
     location: 'Buckhannon, WV',
     bullets: [
@@ -43,7 +43,7 @@ const items = [
   },
   {
     title: 'Outside Sales Representative',
-    org: 'Cole Truck Parts',
+    org: 'Enterprise sales — outside sales',
     period: '2021 — 2022',
     location: 'Jane Lew, WV',
     bullets: [
@@ -85,7 +85,7 @@ export default function Experience() {
     <>
       <SEO
         title="Experience"
-        description="IT consultant in Buckhannon, WV: Chandlar's Enterprises, internal operations application for Readyfuels, NewForce Cohort 11, enterprise sales background at FleetPride and Cole Truck Parts."
+        description="IT consultant in Buckhannon, WV: Chandlar's Enterprises, internal operations application, NewForce Cohort 11, enterprise sales background."
         path="/experience"
         jsonLd={[
           breadcrumbSchema([
@@ -107,11 +107,10 @@ export default function Experience() {
             <p className="answer-box-label">TL;DR</p>
             <p>
               <strong>{profile.name}</strong> spent seven years in enterprise sales and account
-              management (FleetPride, Cole Truck Parts) before completing the NewForce Cohort 11
+              management before completing the NewForce Cohort 11
               data analytics program. He now runs Chandlar's Enterprises — IT support, websites,
               data and spreadsheets, and practical automation — and built an internal operations
-              and compliance application for{' '}
-              <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>.
+              and compliance application.
               Available for IT consulting engagements.
             </p>
           </aside>

@@ -27,8 +27,8 @@ export const projects = [
     actions: [{ label: 'GitHub', href: 'https://github.com/Jacobcdsmith/CONSIM', external: true }],
   },
   {
-    name: 'Internal Operations Application (Readyfuels)',
-    status: 'Shipped · Readyfuels',
+    name: 'Internal Operations Application',
+    status: 'Shipped',
     summary:
       'Full-stack React/Vite/TypeScript web app on Vercel for facility inspections, with QR-driven capture wired into Power Automate.',
     detail:
@@ -36,7 +36,6 @@ export const projects = [
     tags: ['react', 'vite', 'typescript', 'vercel', 'power-automate', 'industrial'],
     actions: [
       { label: 'Read the case study', to: '/blog/satellites-to-street-signs' },
-      { label: 'Readyfuels', href: 'https://readyfuels.com', external: true },
     ],
   },
   {

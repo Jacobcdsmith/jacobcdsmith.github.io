@@ -42,8 +42,7 @@ export default function Services() {
           <aside className="answer-box">
             <p className="answer-box-label">TL;DR</p>
             <p>
-              Operational analytics (proven on the internal operations work at{' '}
-              <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>),
+              Operational analytics (proven on the internal operations work),
               AI red-teaming (built and tested on my own agent stacks first),
               local-first AI systems (JCLAW + MCP infrastructure), and decision-architecture audits.
               Most engagements are 2–4 weeks with optional retainer.

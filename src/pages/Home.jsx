@@ -82,7 +82,7 @@ export default function Home() {
                 </Link>
                 <Link to="/services#analytics-engagements" className="hero-pillar">
                   <span className="hero-pillar-label">Operational analytics</span>
-                  <span className="hero-pillar-text">Dashboards, forecasts, and KPI / safety formula systems shipped for Readyfuels.</span>
+                  <span className="hero-pillar-text">Dashboards, forecasts, and KPI / safety formula systems shipped.</span>
                   <span className="hero-pillar-link">→ services</span>
                 </Link>
                 <Link to="/projects" className="hero-pillar">
@@ -105,7 +105,7 @@ export default function Home() {
             {profile.location}. He runs Chandlar's Enterprises: computer and network support,
             websites, data and spreadsheets, and practical automation. Before that, seven years of
             enterprise sales and account management, then applied analytics and IT work including an
-            internal operations application for <strong>Readyfuels</strong>. NewForce Cohort 11 graduate — {profile.availability.toLowerCase()}.
+            internal operations application. NewForce Cohort 11 graduate — {profile.availability.toLowerCase()}.
           </p>
         </aside>
 

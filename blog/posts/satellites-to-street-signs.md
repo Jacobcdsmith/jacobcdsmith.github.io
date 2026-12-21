@@ -68,4 +68,4 @@ By layering satellite data, an open-source reverse-geocoder, and low-code cloud 
 
 ---
 
-*Built for [Readyfuels](https://readyfuels.com). More on the delivery side of this project is in [Projects](/projects).*
+*Built as internal operations work. More on the delivery side of this project is in [Projects](/projects).*

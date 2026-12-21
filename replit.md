@@ -1,14 +1,14 @@
 # Jacob C. Smith Portfolio
 
 ## Project Overview
-Public-facing professional site and blog for Jacob C. Smith — **IT consultant** based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management (FleetPride, Cole Truck Parts) into applied analytics and machine learning via the NewForce Cohort 11 data science program. Tagline: *"I turn messy, high-dimensional data into decisions and systems that ship."*
+Public-facing professional site and blog for Jacob C. Smith — **IT consultant** based in Buckhannon, West Virginia, with seven years of enterprise sales behind him and account management into applied analytics and machine learning via the NewForce Cohort 11 data science program. Tagline: *"I turn messy, high-dimensional data into decisions and systems that ship."*
 
-Primary positioning is **IT consulting** through Chandlar's Enterprises (résumé front-and-center, `profile.availability` surfaced in the hero). Alongside that: data/ML projects (CONSIM signal processing, the GitHub Language Analysis Platform capstone), shipped client work — an internal operations and compliance application for **Readyfuels** (https://readyfuels.com)  — and local-first AI/agent infrastructure (JCLAW, kairos). Scoped consulting engagements (the four service pillars: operational analytics, AI red-teaming, local-first AI systems, systems audits) remain available as a secondary offering, not the headline identity.
+Primary positioning is **IT consulting** through Chandlar's Enterprises (résumé front-and-center, `profile.availability` surfaced in the hero). Alongside that: data/ML projects (CONSIM signal processing, the GitHub Language Analysis Platform capstone), shipped client work — an internal operations and compliance application — and local-first AI/agent infrastructure (JCLAW, kairos). Scoped consulting engagements (the four service pillars: operational analytics, AI red-teaming, local-first AI systems, systems audits) remain available as a secondary offering, not the headline identity.
 
 Audiences: employers & recruiters (résumé, projects, shipped work — primary), clients & teams (analytics / AI engagements — secondary), and researchers & builders (the writing).
 
 ## Aesthetic
-Archival / cyanotype-blue, monospace-heavy. Archival styling (white background, ALL-CAPS monospace headings, dashed dividers, underlined section titles) (navy dark mode, bracket-wrapped wordmark `[JACOB C. SMITH]`). Square corners (radius 0–2px), no shadows, JetBrains Mono is the primary heading face with Inter for body prose. Cyanotype blue `#1d4dba` is the single accent color across light mode; dark mode is Readyfuels-style navy `#0a1230` with brighter blue `#4d8aff`. Default theme follows OS preference but falls back to light.
+Archival / cyanotype-blue, monospace-heavy. Archival styling (white background, ALL-CAPS monospace headings, dashed dividers, underlined section titles) (navy dark mode, bracket-wrapped wordmark `[JACOB C. SMITH]`). Square corners (radius 0–2px), no shadows, JetBrains Mono is the primary heading face with Inter for body prose. Cyanotype blue `#1d4dba` is the single accent color across light mode; dark mode is a deep navy `#0a1230` with brighter blue `#4d8aff`. Default theme follows OS preference but falls back to light.
 
 ## Tech Stack
 - **Framework:** React 19 + React Router 7
@@ -61,9 +61,9 @@ Archival / cyanotype-blue, monospace-heavy. Archival styling (white background, 
 ## Routes
 - `/` Home — hero ("messy, high-dimensional data into decisions that ship" voice + employer/client/peer audience trio + 3 pillars), TL;DR, services preview (4 pillars), recent posts, selected delivery (3 testimonial cards), FAQ, newsletter, CTA
 - `/about` About bio + résumé download (ML & stats, data & analytics, machine learning, AI/agent systems, web/industrial, embedded skill clusters)
-- `/services` Four scoped offerings (Operational Analytics / AI Red-Teaming / Local-First AI / Systems Audits & Decision Architecture) with proof links to Readyfuels embedded as evidence — positioned as secondary to the job search
+- `/services` Four scoped offerings (Operational Analytics / AI Red-Teaming / Local-First AI / Systems Audits & Decision Architecture) with proof links embedded as evidence — positioned as secondary to the job search
 - `/projects` Project showcase (GitHub Language Analysis Platform, CONSIM, internal operations application, JCLAW, kairos, agent-flow-canvas, Wave Analyzer, NIGHTMARE pentesting suite, UNIHIKER K10, ESP32-S3, this site, pro bono engagements). Featured "How it works" section above the grid renders an interactive `AgentGatewaySchematic` (cyanotype blueprint SVG; CLIENT → WS GATEWAY → SOUL.md → ROUTER → CODEGEN/RED-TEAM/RESOURCE → TOOL CALLS → RESPONSE) with three CSS-keyframe-animated request packets, hover-to-pause, click-to-reveal node detail, keyboard reachable, `prefers-reduced-motion` respected, screen-reader fallback list, light + dark theme.
-- `/experience` Career timeline (FleetPride, Cole Truck Parts, NewForce Cohort 11, data/ML projects, Readyfuels delivery, Bridging Innovations) + résumé download
+- `/experience` Career timeline (NewForce Cohort 11, data/ML projects, internal operations delivery, Bridging Innovations) + résumé download
 - `/contact` Contact methods, free discovery call, NDAs welcome
 - `/blog` Blog index with search, category filters, featured post
 - `/blog/:slug` Blog post with reading time, tags, social share, related posts
@@ -79,7 +79,7 @@ Archival / cyanotype-blue, monospace-heavy. Archival styling (white background, 
 
 ## Theming
 - Pre-paint script in `index.html` (canonical), mirrored verbatim in `main.jsx` (fallback) and `scripts/generate-blog-pages.mjs` (`THEME_BOOTSTRAP_SCRIPT`). All three default to LIGHT when no `prefers-color-scheme: dark` is set.
-- All colors driven by CSS custom properties in `:root` (light, default) and `:root[data-theme='dark']` (Readyfuels navy override).
+- All colors driven by CSS custom properties in `:root` (light, default) and `:root[data-theme='dark']` (deep navy override).
 - `ThemeToggle` component in the header.
 
 ## Development
@@ -117,7 +117,7 @@ Archival / cyanotype-blue, monospace-heavy. Archival styling (white background, 
 ## Anonymization & naming rules
 - The regional hospitality client (referenced under pro-bono engagements) must NOT be named anywhere in copy, alt text, links, schema, or comments. Refer to it generically (e.g. "regional hospitality client").
 - Spark / sparkwv.org, NewForce, and Bridging Innovations Morgantown are public references and may be named.
-- Readyfuels (https://readyfuels.com) may be named as a former employer. Client systems are described generically (internal operations application); never name the client site or facility. Always link with `target="_blank" rel="noopener noreferrer"`.
+- Previous employers are not named on the site (the résumé PDF excepted). Client systems are described generically (internal operations application); never name a former employer, client site, or facility.
 - The site does not advertise an active W-2 job search; positioning is independent practice taking engagements.
 
 ## Snapshot / restore points

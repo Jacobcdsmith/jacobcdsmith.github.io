@@ -15,7 +15,7 @@ export default function Projects() {
     <>
       <SEO
         title="Projects"
-        description="Data analysis and ML engineering projects: GitHub Language Analysis Platform, CONSIM signal processing, an internal operations and compliance application (Readyfuels), JCLAW agentic runtime, kairos, Wave Analyzer, and a red-teaming suite — plus embedded and operational analytics work."
+        description="Data analysis and ML engineering projects: GitHub Language Analysis Platform, CONSIM signal processing, an internal operations and compliance application, JCLAW agentic runtime, kairos, Wave Analyzer, and a red-teaming suite — plus embedded and operational analytics work."
         path="/projects"
         jsonLd={[
           breadcrumbSchema([
@@ -40,8 +40,7 @@ export default function Projects() {
               Data &amp; ML: the <strong>GitHub Language Analysis Platform</strong> (1,200+ repo
               capstone) and <strong>CONSIM</strong>, a signal-processing framework
               built with PyTorch/JAX. Client work: the{' '}
-              <strong>internal operations and compliance application</strong> for{' '}
-              <a href="https://readyfuels.com" target="_blank" rel="noopener noreferrer">Readyfuels</a>.
+              <strong>internal operations and compliance application</strong>.
               Agent infrastructure: <strong>JCLAW</strong> and{' '}
               <strong>kairos</strong>, a local-first knowledge tool. Also: an Android RF/audio
               spectrum analyzer, a red-teaming console, and embedded work on the UNIHIKER K10 and
